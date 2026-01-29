@@ -1,0 +1,80 @@
+:root {
+  --bg: #ffffff;
+  --card: #f8f8fa;
+  --text: #111111;
+  --muted: #6e6e73;
+  --accent-start: #a855f7;
+  --accent-mid: #ec4899;
+  --accent-end: #5ad3ff;
+  --radius: 18px;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", Inter, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.app-header {
+  padding: 20px;
+  text-align: center;
+}
+
+.logo {
+  width: 72px;
+  height: 72px;
+}
+
+.tagline {
+  display: block;
+  font-size: 13px;
+  color: var(--muted);
+  margin-top: 6px;
+}
+
+.page {
+  padding: 24px;
+}
+
+h1 {
+  font-size: 28px;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.primary-btn {
+  width: 100%;
+  padding: 16px;
+  border-radius: 999px;
+  border: none;
+  font-size: 16px;
+  font-weight: 600;
+  color: white;
+  background: linear-gradient(
+    90deg,
+    var(--accent-start),
+    var(--accent-mid),
+    var(--accent-end)
+  );
+}
+
+.services {
+  margin-top: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.service-card {
+  background: var(--card);
+  padding: 18px;
+  border-radius: var(--radius);
+  font-weight: 500;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.04);
+}
